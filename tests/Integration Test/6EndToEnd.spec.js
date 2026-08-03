@@ -1,6 +1,6 @@
 import {test,expect}  from "@playwright/test"
 
-test("EndtoEnd", async({page})=>
+test("EndtoEnd Merging", async({page})=>
 {
 
     const productname ='ZARA COAT 3';
